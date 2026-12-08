@@ -1,4 +1,4 @@
-﻿# Fetch Today's Top Hugging Face Daily Papers + Fastest-Rising New AI GitHub Repos
+# Fetch Today's Top Hugging Face Daily Papers + Fastest-Rising New AI GitHub Repos
 $ErrorActionPreference = "Continue"
 
 $cred = ("protocol=https`nhost=github.com`n" | git credential fill) -join "`n"
