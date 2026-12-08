@@ -1,6 +1,6 @@
-# 📅 Master One-by-One Reading & Implementation Tracker (145 Repos)
+# 📅 Master One-by-One Reading & Implementation Tracker (164 Repos)
 
-Follow these **9 progressive phases** in order. Check `[x]` each box only after you have **cloned or browsed the core implementation files** and understood the core abstraction.
+Follow these **10 progressive phases** in order. Check `[x]` each box only after you have **cloned or browsed the core implementation files** and understood the core abstraction.
 
 ---
 
@@ -165,3 +165,24 @@ Follow these **9 progressive phases** in order. Check `[x]` each box only after 
 142. [ ] `garrytan/gstack` — High-trust agentic QA, code review & evidence-backed PR workflow skills
 143. [ ] `Leonxlnx/taste-skill` — Visual art direction & browser-verified UI taste skill for coding agents
 144. [ ] `nasa-jpl/rosa` — NASA JPL's natural-language ROS1/ROS2 robotics diagnostic & control agent
+
+## Phase 10: Next-Gen Frontier Research Paradigms & Live Paper Radars (145–163)
+145. [ ] `facebookresearch/coconut` — Chain of Continuous Thought (reasoning in continuous latent vectors instead of discrete text tokens)
+146. [ ] `SakanaAI/continuous-thought-machines` — Neural synchronization & unfolding internal thought-time dynamics
+147. [ ] `lucidrains/titans-pytorch` — Google's *Titans*: surprise-driven gradient Neural Long-Term Memory at test time
+148. [ ] `test-time-training/ttt-lm-pytorch` — *Test-Time Training (TTT)*: hidden states as mini neural nets running live gradient descent
+149. [ ] `SakanaAI/text-to-lora` — Hypernetworks generating instant task-specific LoRA weights from text descriptions
+150. [ ] `SakanaAI/self-adaptive-llms` — Real-time self-adapting weight Singular Value fine-tuning (`Transformer²`)
+151. [ ] `ML-GSAI/LLaDA` — Large Language Diffusion Models (bidirectional parallel masked text generation)
+152. [ ] `DreamLM/Dream` — Open 7B Diffusion Language Model rivaling autoregressive LLMs
+153. [ ] `facebookresearch/blt` — Byte Latent Transformer (tokenizer-free entropy-patched raw byte modeling)
+154. [ ] `facebookresearch/vjepa2` — Yann LeCun's V-JEPA 2 action-conditioned physical world representation learning
+155. [ ] `NVIDIA/cosmos` — World Foundation Models for Physical AI, robotics & simulation
+156. [ ] `Genesis-Embodied-AI/genesis-world` — 43M FPS differentiable 4D universal physics & embodied world engine
+157. [ ] `SakanaAI/AI-Scientist-v2` — Autonomous scientific discovery via agentic tree search
+158. [ ] `SakanaAI/ShinkaEvolve` — Sample-efficient open-ended program & algorithm evolution
+159. [ ] `SakanaAI/evolutionary-model-merge` — Breeding hybrid open-weight LLMs via evolutionary tensor merging
+160. [ ] `arcprize/ARC-AGI-2` — Fluid general intelligence & few-shot test-time abstraction benchmark
+161. [ ] `dair-ai/AI-Papers-of-the-Week` — Weekly curated top 10 ML/LLM/Agent research papers with code
+162. [ ] `Hannibal046/Awesome-LLM` — Living taxonomy of milestone LLM & post-training papers
+163. [ ] `karpathy/arxiv-sanity-lite` — Personalized SVM paper recommendation engine over daily arXiv
