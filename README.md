@@ -18,10 +18,13 @@ Work through each folder or file one at a time and check the `[ ]` boxes as you 
 | **04** | [04-frontier-llms-rl-and-post-training.md](./tracks/04-frontier-llms-rl-and-post-training.md) | **Frontier Models, RLHF, GRPO & Post-Training** — DeepSeek-R1/V3, verl, OpenRLHF, TRL, Unsloth, CleanRL, OpenSpiel, Gymnasium, LeRobot | 16 |
 | **05** | [05-ml-systems-kernels-and-inference.md](./tracks/05-ml-systems-kernels-and-inference.md) | **GPU Kernels, Distributed Training & Inference Engines** — PyTorch, Triton, FlashAttention, vLLM, SGLang, llama.cpp, TorchTitan, Megatron-LM, Ray | 14 |
 | **06** | [06-free-courses-papers-and-foundations.md](./tracks/06-free-courses-papers-and-foundations.md) | **Famous Free Textbooks, Annotated Papers & Benchmarks** — Annotated DL Papers (`labmlai`), D2L, LLMs-from-scratch, Karpathy `LLM101n`, `lm-evaluation-harness` | 10 |
+| **07** | [07-biological-connectomes-166k-fly-brain-and-embodied-neuro.md](./tracks/07-biological-connectomes-166k-fly-brain-and-embodied-neuro.md) | **Whole-Brain Connectomes (~139k–166k Fruit Fly Neurons) & Embodied Neuro** — FlyWire & MaleCNS PyTorch/CUDA brain emulations, `flybody` MuJoCo, `flyvis` Nature DMN, FlyDrones, NeuroMechFly v2 | 11 |
+| **08** | [08-uncensored-abliteration-reverse-engineering-and-ethical-security.md](./tracks/08-uncensored-abliteration-reverse-engineering-and-ethical-security.md) | **Weight Surgery (Abliteration / Uncensoring), Ethical AI Red-Teaming & Binary Reverse Engineering** — `heretic`, Refusal-Direction Orthogonalization, RepE, SAELens, `garak`, `PyRIT`, `agentdojo`, Ghidra + `GhidraMCP`, Frida, `angr` | 24 |
+| **09** | [09-google-demolab-and-high-impact-interactive-labs.md](./tracks/09-google-demolab-and-high-impact-interactive-labs.md) | **Google `demolab` & High-Impact Interactive Showcases** — `google-gemini/demolab`, Live API WebSockets, Computer-Use Agents, Starter Applets, NASA JPL `ROSA`, `graphify` | 11 |
 
 ### 🛠️ Additional Playbooks
 - 🎯 **[OPEN_SOURCE_CONTRIBUTION_PLAYBOOK.md](./OPEN_SOURCE_CONTRIBUTION_PLAYBOOK.md)** — Exact direct links to `good first issue` & `help wanted` queues on top AI repositories, plus the strategy to land merged PRs in frontier repos and become a Top 1% AI Engineer.
-- 📅 **[ONE_BY_ONE_READING_TRACKER.md](./ONE_BY_ONE_READING_TRACKER.md)** — Master sequential 98-repo checklist ordered from **Foundational Neurons → Scaling & Kernels → Post-Training RL → Autonomous Agents → Frontier Research**.
+- 📅 **[ONE_BY_ONE_READING_TRACKER.md](./ONE_BY_ONE_READING_TRACKER.md)** — Master sequential **145-repo checklist** ordered from **Foundational Neurons → Scaling & Kernels → Post-Training RL → Autonomous Agents → Biological Connectomes → Abliteration & Reverse Engineering → Interactive Demo Labs**.
 - 🔄 **[scripts/sync_stars.ps1](./scripts/sync_stars.ps1)** — One-command PowerShell script to star/sync all repositories in [`repos.json`](./repos.json) and refresh live star/issue counts anytime.
 
 ---

@@ -1,6 +1,6 @@
-# 📅 Master One-by-One Reading & Implementation Tracker (98 Repos)
+# 📅 Master One-by-One Reading & Implementation Tracker (145 Repos)
 
-Follow these **6 progressive phases** in order. Check `[x]` each box only after you have **cloned or browsed the core implementation files** and understood the core abstraction.
+Follow these **9 progressive phases** in order. Check `[x]` each box only after you have **cloned or browsed the core implementation files** and understood the core abstraction.
 
 ---
 
@@ -113,3 +113,55 @@ Follow these **6 progressive phases** in order. Check `[x]` each box only after 
 96. [ ] `anthropics/claude-cookbooks` — Production agent, caching & eval patterns
 97. [ ] `google-gemini/cookbook` — Multimodal, Live API & Gemini SDK recipes
 98. [ ] `openai/openai-cookbook` + `dair-ai/Prompt-Engineering-Guide` — Context engineering & eval recipes
+
+## Phase 7: Biological Connectomes (~139k–166k Fruit Fly Neurons) & Embodied Neuro-AI (99–109)
+99. [ ] `eonsystemspbc/fly-brain` — *Drosophila* whole-brain connectome emulation in PyTorch / CUDA / Brian2
+100. [ ] `philshiu/Drosophila_brain_model` — *Nature* LIF computational connectome predicting real motor behavior
+101. [ ] `TuragaLab/flybody` — Janelia + DeepMind MuJoCo 3D biomechanical fruit fly body & RL tasks
+102. [ ] `TuragaLab/flyvis` — Connectome-constrained Deep Mechanistic Network (DMN) of fly vision in PyTorch
+103. [ ] `NeLy-EPFL/flygym` — NeuroMechFly v2 embodied sensorimotor control simulation
+104. [ ] `SpikeCalls/FlyDrones` — Real fruit fly spiking connectome piloting a 3D camera drone
+105. [ ] `DenisSergeevitch/desktop-fly` — Live spiking FlyWire connectome driving an autonomous 3D desktop fly
+106. [ ] `cobanov/awesome-fly` — Complete index of MaleCNS (~166k neurons) & FlyWire simulations and datasets
+107. [ ] `flyconnectome/flywire_annotations` — Official FlyWire neuron types, neurotransmitter & lineage annotations
+108. [ ] `navis-org/navis` — Python neuroanatomy & synaptic adjacency matrix toolkit
+109. [ ] `heyseth/worm-sim` — 302-neuron *C. elegans* connectome browser simulator
+
+## Phase 8: Weight Surgery ("Uncensored" Abliteration), Ethical AI Red-Teaming & Reverse Engineering (110–133)
+110. [ ] `Sumandora/remove-refusals-with-transformers` — Pure linear-algebra refusal-direction orthogonalization in 150 lines
+111. [ ] `p-e-w/heretic` — Training-free weight modification (removing over-refusals, slop & sycophancy with KL guards)
+112. [ ] `FailSpy/abliterator` — Targeted feature ablation library built on `TransformerLens`
+113. [ ] `andyzoujm/representation-engineering` — Linear Artificial Tomography & cognitive concept vectors (RepE)
+114. [ ] `nrimsky/CAA` — Contrastive Activation Addition inference-time steering vectors
+115. [ ] `decoderesearch/SAELens` — Training & clamping Sparse Autoencoder (SAE) monosemantic features
+116. [ ] `ndif-team/nnsight` — Inspecting & intervening on hidden states of giant open-weight models
+117. [ ] `stanfordnlp/pyvene` — Causal & interchange intervention library for PyTorch models
+118. [ ] `promptfoo/promptfoo` — Automated LLM/Agent evaluation & OWASP LLM Top 10 red-teaming scanner
+119. [ ] `NVIDIA/garak` — Automated LLM vulnerability & jailbreak probe scanner
+120. [ ] `microsoft/PyRIT` — Multi-turn adversarial agent-vs-agent AI Red Teaming toolkit
+121. [ ] `llm-attacks/llm-attacks` — GCG white-box gradient-based universal adversarial suffixes
+122. [ ] `ethz-spylab/agentdojo` — Indirect prompt-injection attacks & defenses benchmark for tool-using agents
+123. [ ] `UKGovernmentBEIS/inspect_ai` — Frontier model capability, coding & cyber safety evaluation harness
+124. [ ] `NVIDIA-NeMo/Guardrails` — Programmable execution & dialog safety rails for agents
+125. [ ] `protectai/llm-guard` — Low-latency prompt injection, PII & output security scanners
+126. [ ] `NationalSecurityAgency/ghidra` — Open-source multi-architecture disassembler & decompiler
+127. [ ] `LaurieWired/GhidraMCP` — MCP server connecting AI agents directly to Ghidra binary decompilation
+128. [ ] `mrexodia/ida-pro-mcp` — MCP server bridging IDA Pro reverse engineering with AI coding agents
+129. [ ] `frida/frida` — Dynamic runtime binary instrumentation & memory hooking toolkit
+130. [ ] `angr/angr` — Symbolic execution & Z3 constraint-solving binary analysis in Python
+131. [ ] `x64dbg/x64dbg` — Open-source Windows x64/x32 assembly debugger
+132. [ ] `radareorg/radare2` — Scriptable CLI disassembly & binary reverse engineering suite
+133. [ ] `mytechnotalent/Reverse-Engineering` — Free x86/x64/ARM/RISC-V assembly reverse engineering course
+
+## Phase 9: Google `demolab` & High-Impact Interactive Showcases (134–144)
+134. [ ] `google-gemini/demolab` — Official Google Gemini launch demo skills, prompts & reproduction scripts
+135. [ ] `google-gemini/starter-applets` — Interactive spatial, video & generative UI Google AI Studio apps
+136. [ ] `google-gemini/live-api-web-console` — Real-time WebSocket voice + camera/screen-share multimodal agent UI
+137. [ ] `google-gemini/computer-use-preview` — Pixel-grounded GUI / browser computer-use agent loop
+138. [ ] `google-gemini/gemini-fullstack-langgraph-quickstart` — Iterative search-reflect-cite Deep Research full-stack agent
+139. [ ] `google-gemini/genai-processors` — Parallel async multimodal stream processing pipeline library
+140. [ ] `google-gemini/gemini-skills` — Official Gemini SDK, Live API & agent interaction skills
+141. [ ] `Graphify-Labs/graphify` — Local AST + schema deterministic codebase Knowledge Graph for agents
+142. [ ] `garrytan/gstack` — High-trust agentic QA, code review & evidence-backed PR workflow skills
+143. [ ] `Leonxlnx/taste-skill` — Visual art direction & browser-verified UI taste skill for coding agents
+144. [ ] `nasa-jpl/rosa` — NASA JPL's natural-language ROS1/ROS2 robotics diagnostic & control agent
