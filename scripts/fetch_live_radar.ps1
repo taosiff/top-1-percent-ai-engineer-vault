@@ -40,7 +40,7 @@ $lines += ""
 
 try {
     $since = (Get-Date).AddDays(-14).ToString("yyyy-MM-dd")
-    $q = "created:>$since (llm OR agent OR transformer OR neural OR deep-learning OR rlhf OR mcp) stars:>150"
+    $q = "created:>$since (llm OR agent OR transformer OR neural OR deep-learning) stars:>150"
     $uri = "https://api.github.com/search/repositories?q=$([uri]::EscapeDataString($q))&sort=stars&order=desc&per_page=15"
     $res = Invoke-RestMethod -Uri $uri -Headers $ghHeaders
     foreach ($item in $res.items) {
